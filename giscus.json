@@ -1,0 +1,8 @@
+{
+  "origins": [
+    "https://www.richardsenior.net",
+    "https://richardsenior.net",
+    "http://localhost:8765"
+  ],
+  "defaultCommentOrder": "oldest"
+}
